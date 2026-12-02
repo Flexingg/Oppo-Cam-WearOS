@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OppoCam Wear</string>
+    <string name="accessibility_service_label">OppoCam Stock Camera Bridge</string>
+    <string name="accessibility_service_description">Allows your Pixel Watch to trigger shutter, zoom, flip lenses, and switch Photo/Video inside the stock Oppo Camera app.</string>
+</resources>
